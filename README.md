@@ -1,6 +1,6 @@
 # HoloSevenS☆Atack25☆
 <p>
-ホロライブメンバー25人の七並べを作る予定地。
+ホロライブメンバー25人(厳密にはちょっと違う人も入ってるが)の七並べを作る予定地。
 <p>
 <b>このドット絵をきれいに仕上げてくれる職人募集</b><br>
 <img width="240" height="240" alt="chars" src="https://github.com/user-attachments/assets/c10ee57b-c6aa-48d4-a7fe-74fd4473abfe" /><br>
@@ -11,6 +11,7 @@
 ②パスする時<br>
 ③負けた時<br>
 ④勝った時<br>
+※下記セリフは今のところテキトー
 <pre>
 --- 01 ---
 うい,1,0
