@@ -2,11 +2,11 @@
 <p>
 ホロライブメンバー25人(厳密にはちょっと違う人も入ってるが)の七並べを作る予定地。
 <p>
-<b>このドット絵をきれいに仕上げてくれる職人募集</b><br>
-<img width="240" height="240" alt="chars" src="https://github.com/user-attachments/assets/c10ee57b-c6aa-48d4-a7fe-74fd4473abfe" /><br>
+<b>このドット絵を"仕上げて"くれる職人募集</b><br>
+<img width="240" height="240" alt="chars" src="https://github.com/user-attachments/assets/8a958404-0348-42eb-8051-38e7439c7ce5" /><br>
 左上1人目はプレイヤー(YaGoo)、一人当たりの顔画像サイズは48×48ピクセル<br>
 <p>
-<b>台詞募集(いかにも"言いそう"な"らしい"セリフを)</b><br>
+<b>台詞募集(いかにも"言いそう"な、"らしい"セリフを)</b><br>
 ①出せるカードがある時<br>
 ②パスする時<br>
 ③負けた時<br>
